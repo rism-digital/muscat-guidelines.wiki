@@ -11,6 +11,9 @@ If there is an issue, you will need an approval. Keyboard shortcut is `Alt` + `E
 
 https://rism.crowdin.com/editor/7/all/en-de?view=comfortable&filter=basic&value=33  
 
+Blue text must turn into green text.
+
+Dark Mode might result in not seeing all the colors. See: Editor Settings.
 
 
 
