@@ -13,7 +13,7 @@ https://rism.crowdin.com/editor/7/all/en-de?view=comfortable&filter=basic&value=
 
 Blue text must turn into green text.
 
-Dark Mode might result in not seeing all the colors. See: Editor Settings.
+Having your screen in dark mode might result in not seeing all the colors. See the Editor Settings to change this.
 
 
 
