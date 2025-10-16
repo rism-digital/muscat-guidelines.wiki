@@ -4,6 +4,8 @@ The legacy guidelines are found in a separate branch: https://github.com/rism-di
 
 Files there are in the Default folder: https://github.com/rism-digital/muscat-guidelines/tree/legacy-guidelines/default  
 
+Use the "Go to file" box to search because not all files are listed on the page. Search by your language abbreviation to quickly filter just for your language. Online tools can convert the HTML to text, or strip the HTML tags, for easier reading.  
+
 All HTML files can be downloaded from https://github.com/rism-digital/muscat-guidelines/tree/legacy-guidelines if you click the green button Code, then Download ZIP.  
 
 PDFs of the last state of the Guidelines pages (April 2025) are here:
